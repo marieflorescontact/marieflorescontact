@@ -1,6 +1,6 @@
-![](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
-
-<img src="[cover.jpg](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)" width="350" />
+<p align="center">
+  <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="350" />
+</p>
 
 
 ### Hi, I'm Marie 👋
