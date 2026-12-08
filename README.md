@@ -1,5 +1,6 @@
 
 ![](https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif)
+<img src="cover.jpg" width="350" />
 
 
 ### Hi, I'm Marie 👋
